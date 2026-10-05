@@ -1,0 +1,11 @@
+{
+  "name": "clawd-factory",
+  "version": "0.1.0",
+  "description": "ツール呼び出しのたびにClawdが1匹増え、持ち場で働く様子をペインに表示する作業状況モニター",
+  "author": { "name": "jnk0vc", "url": "https://github.com/jnk0vc" },
+  "homepage": "https://github.com/jnk0vc/clawd-factory",
+  "repository": "https://github.com/jnk0vc/clawd-factory",
+  "license": "MIT",
+  "keywords": ["mod", "pane", "visualization", "clawd"],
+  "types": "./types/index.d.ts"
+}

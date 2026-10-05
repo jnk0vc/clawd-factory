@@ -1,0 +1,16 @@
+{
+  "name": "clawd-factory",
+  "owner": { "name": "jnk0vc", "url": "https://github.com/jnk0vc" },
+  "metadata": {
+    "description": "Clawd Factory: Claude Codeの作業状況を、働くClawdたちで見せるmod"
+  },
+  "plugins": [
+    {
+      "name": "clawd-factory",
+      "source": "./plugins/clawd-factory",
+      "description": "ツール呼び出しのたびにClawdが1匹増え、持ち場で働く様子をペインに表示する作業状況モニター",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}
